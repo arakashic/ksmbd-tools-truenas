@@ -1,0 +1,15 @@
+Description: Avoid repeatedly starting ksmbd without a configuration
+Author: Alex Myczko <tar@debian.org>
+Bug-Debian: https://bugs.debian.org/1069328
+Last-Update: 2025-11-03
+
+--- ksmbd-tools-3.5.5.orig/ksmbd.service.in
++++ ksmbd-tools-3.5.5/ksmbd.service.in
+@@ -2,6 +2,7 @@
+ Description=ksmbd userspace daemon
+ Requires=modprobe@ksmbd.service
+ Wants=network-online.target
++ConditionPathExists=/etc/ksmbd/ksmbd.conf
+ After=modprobe@ksmbd.service network.target network-online.target
+ 
+ [Service]

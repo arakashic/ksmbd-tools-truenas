@@ -11,4 +11,21 @@ mkdir /etc/ksmbd/
 
 Run ksmbd.mountd to start the kernel mode smb daemon.
 
- -- Gürkan Myczko <gurkan@phys.ethz.ch>  Fri, 01 Oct 2021 09:46:16 +0200
+A very simple smb.conf is here
+[global]
+        netbios name = SMBD
+
+[me]
+        comment = content server share
+#       guest ok = yes
+        writable = yes
+        path = /some/where
+        write ok = yes
+        store dos attributes = no
+        force user = me
+        force group = me
+        hide dot files = no
+        valid users = me
+        write list = me
+
+ -- Alex Myczko <tar@debian.org>  Fri, 01 Oct 2021 09:46:16 +0200

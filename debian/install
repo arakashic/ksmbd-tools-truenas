@@ -1,1 +1,1 @@
-ksmbd.service lib/systemd/system
+ksmbd.service usr/lib/systemd/system

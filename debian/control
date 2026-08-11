@@ -1,14 +1,15 @@
 Source: ksmbd-tools
 Section: utils
 Priority: optional
-Maintainer: Gürkan Myczko <tar@debian.org>
-Build-Depends: debhelper-compat (= 13), autoconf, pkg-config, libnl-3-dev, libnl-genl-3-dev, libglib2.0-dev
-Standards-Version: 4.6.0
+Maintainer: Alex Myczko <tar@debian.org>
+Build-Depends: debhelper-compat (= 13), autoconf, pkgconf, libnl-3-dev, libnl-genl-3-dev, libglib2.0-dev
+Standards-Version: 4.7.2
+Vcs-Browser: https://salsa.debian.org/debian/ksmbd-tools
+Vcs-Git: https://salsa.debian.org/debian/ksmbd-tools.git
 Homepage: https://github.com/cifsd-team/ksmbd-tools
-Rules-Requires-Root: no
 
 Package: ksmbd-tools
-Architecture: any
+Architecture: linux-any
 Depends: ${shlibs:Depends}, ${misc:Depends}
 Description: cifsd kernel server userspace utilities
  This is an alternative implementation of the CIFS/SMB3 control utilities.

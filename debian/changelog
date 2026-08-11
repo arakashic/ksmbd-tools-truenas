@@ -1,8 +1,106 @@
+ksmbd-tools (3.5.6-1+truenas1) unstable; urgency=medium
+
+  * Refresh the Debian packaging for upstream 3.5.6.
+  * Keep ksmbd-tools co-installable with Samba for TrueNAS.
+
+ -- Yanfei Guo <yanf.guo@gmail.com>  Tue, 11 Aug 2026 02:44:20 +0000
+
+ksmbd-tools (3.5.6-1) unstable; urgency=medium
+
+  * New upstream version.
+
+ -- Alex Myczko <tar@debian.org>  Thu, 04 Dec 2025 18:40:53 +0000
+
+ksmbd-tools (3.5.5-3) unstable; urgency=medium
+
+  * d/control:
+    - limit Arch to linux-any.
+    - drop Rules-Requires-Root.
+
+ -- Alex Myczko <tar@debian.org>  Fri, 14 Nov 2025 09:54:17 +0100
+
+ksmbd-tools (3.5.5-2) unstable; urgency=medium
+
+  * Stop syslog spam, thanks Eddie Carswell. (Closes: #1069328)
+
+ -- Alex Myczko <tar@debian.org>  Mon, 03 Nov 2025 08:19:43 +0100
+
+ksmbd-tools (3.5.5-1) unstable; urgency=medium
+
+  * New upstream version.
+
+ -- Alex Myczko <tar@debian.org>  Fri, 17 Oct 2025 08:11:41 +0200
+
+ksmbd-tools (3.5.4-1) unstable; urgency=medium
+
+  * New upstream version.
+  * Bump standards version to 4.7.2.
+  * d/copyright:
+    - bump years.
+    - update FSF address.
+
+ -- Alex Myczko <tar@debian.org>  Thu, 09 Oct 2025 10:38:29 +0200
+
 ksmbd-tools (3.5.3-1) unstable; urgency=medium
 
   * New upstream version.
 
- -- Yanfei Guo <yanf.guo@gmail.com>  Wed, 25 Dec 2024 22:22:00 -0700
+ -- Alex Myczko <tar@debian.org>  Thu, 12 Dec 2024 14:20:27 +0000
+
+ksmbd-tools (3.5.2-3) unstable; urgency=medium
+
+  * Move aliased files from / to /usr. (Closes: #1073721)
+
+ -- Alex Myczko <tar@debian.org>  Sat, 27 Jul 2024 12:15:21 +0000
+
+ksmbd-tools (3.5.2-2) unstable; urgency=medium
+
+  * d/install: update path.
+  * Bump standards version to 4.7.0.
+
+ -- Alex Myczko <tar@debian.org>  Mon, 06 May 2024 12:36:45 +0200
+
+ksmbd-tools (3.5.2-1) unstable; urgency=medium
+
+  * New upstream version.
+  * d/copyright: bump years.
+  * d/control: change pkg-config to pkgconf.
+
+ -- Gürkan Myczko <tar@debian.org>  Mon, 08 Apr 2024 12:31:59 +0200
+
+ksmbd-tools (3.5.1-1) unstable; urgency=medium
+
+  * New upstream version.
+
+ -- Gürkan Myczko <tar@debian.org>  Tue, 14 Nov 2023 10:52:17 +0100
+
+ksmbd-tools (3.5.0-1) unstable; urgency=medium
+
+  * New upstream version.
+
+ -- Gürkan Myczko <tar@debian.org>  Wed, 01 Nov 2023 16:37:39 +0100
+
+ksmbd-tools (3.4.9-1) unstable; urgency=medium
+
+  * New upstream version.
+  * d/README.Debian updated.
+
+ -- Gürkan Myczko <tar@debian.org>  Mon, 31 Jul 2023 22:03:45 +0200
+
+ksmbd-tools (3.4.8-2) unstable; urgency=medium
+
+  * Upload to unstable.
+  * d/control: add Vcs fields.
+
+ -- Gürkan Myczko <tar@debian.org>  Sun, 11 Jun 2023 12:50:39 +0200
+
+ksmbd-tools (3.4.8-1) experimental; urgency=medium
+
+  * New upstream version.
+  * Bump standards version to 4.6.2.
+  * d/*.8 replaced with upstream manpages.
+
+ -- Gürkan Myczko <tar@debian.org>  Wed, 12 Apr 2023 22:26:44 +0200
 
 ksmbd-tools (3.4.7-1) unstable; urgency=medium
 
